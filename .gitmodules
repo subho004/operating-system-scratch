@@ -1,0 +1,6 @@
+[submodule "os-tutorial"]
+	path = os-tutorial
+	url = https://github.com/cfenollosa/os-tutorial.git
+[submodule "xv6-riscv"]
+	path = xv6-riscv
+	url = https://github.com/mit-pdos/xv6-riscv.git
